@@ -34,6 +34,7 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.realestate.R
 import com.example.realestate.feature.home.MainScreen
+import com.example.realestate.feature.profile.ProfileScreen
 import com.example.realestate.feature.splash.SplashScreen
 
 @Composable
@@ -62,6 +63,9 @@ fun AppNav(){
                     })
                 }
                 composable (Screen.Home.route){ MainScreen() }
+                composable(Screen.Profile.route){
+                    ProfileScreen(navController)
+                }
             }
 
             if(showBottomBar){
