@@ -29,6 +29,7 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import androidx.navigation.compose.rememberNavController
 import com.example.realestate.R
+import com.example.realestate.ui.components.OptionRow
 import com.example.realestate.ui.components.TopBar
 
 @Composable
@@ -76,7 +77,14 @@ fun ProfileScreen(navController: NavController){
                 color=colorResource(R.color.black)
             )
         } }
-        item { Spacer(Modifier.height(24.dp))}
+        item { Spacer(Modifier.height(24.dp)) }
+        item { OptionRow(title = "Account Information") }
+        item { OptionRow(title = "Security") }
+        item { OptionRow(title = "Notification") }
+        item { OptionRow(title = "Language") }
+        item { OptionRow(title = "Team & Condition") }
+        item { OptionRow(title = "Privacy Policy") }
+        item { Spacer(Modifier.height(8.dp)) }
     }
 }
 
